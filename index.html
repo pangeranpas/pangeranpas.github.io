@@ -7,11 +7,15 @@
   <meta name="description" content="Experienced Odoo ERP Developer & Software Engineer with 7+ years specializing in Python, ERP customization, enterprise application development, PostgreSQL, and business process automation." />
   <meta name="keywords" content="Odoo Developer, ERP Developer, Python Developer, Software Engineer, Bekasi, Indonesia, Odoo Customization" />
   <meta name="author" content="Pangeran Christian Pardamean Pasaribu" />
-  <meta property="og:title" content="Pangeran Pasaribu — Odoo ERP Developer & Software Engineer" />
+  <meta property="og:title" content="Pangeran Christian Pardamean Pasaribu — Odoo ERP Developer & Software Engineer" />
   <meta property="og:description" content="7+ years experience in Odoo ERP, Python, enterprise software development." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://pangeranpas.github.io" />
   <link rel="canonical" href="https://pangeranpas.github.io" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <noscript>
+    <style>.reveal { opacity: 1 !important; transform: none !important; }</style>
+  </noscript>
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -100,13 +104,13 @@
   <!-- ===================== NAVBAR ===================== -->
   <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" role="navigation" aria-label="Main navigation">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16 md:h-18">
+      <div class="flex items-center justify-between h-16 md:h-[72px]">
         <!-- Logo -->
         <a href="#hero" class="flex items-center gap-2 group" aria-label="Home">
           <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center font-bold text-sm font-mono shadow-lg group-hover:scale-110 transition-transform duration-200">
             PCP
           </div>
-          <span class="font-semibold text-sm text-gray-300 hidden sm:block group-hover:text-white transition-colors">Pangeran Pasaribu</span>
+          <span class="font-semibold text-sm text-gray-300 hidden sm:block md:hidden xl:block group-hover:text-white transition-colors whitespace-nowrap">Pangeran Christian Pardamean Pasaribu</span>
         </a>
 
         <!-- Desktop Nav Links -->
@@ -153,8 +157,9 @@
     </div>
   </nav>
 
+  <main>
   <!-- ===================== HERO ===================== -->
-  <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+  <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16 md:pt-[72px]">
     <!-- Background elements -->
     <div class="absolute inset-0 bg-hero-gradient"></div>
     <div class="hero-grid absolute inset-0 opacity-20"></div>
@@ -178,6 +183,7 @@
           <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-4 hero-animate" style="--delay: 0.1s">
             <span class="text-white">Pangeran</span><br/>
             <span class="text-gradient-animated">Christian</span><br/>
+            <span class="text-gradient-animated">Pardamean</span><br/>
             <span class="text-white">Pasaribu</span>
           </h1>
 
@@ -221,7 +227,7 @@
             </a>
             <a href="https://www.linkedin.com/in/pangeranpas" target="_blank" rel="noopener noreferrer"
                class="flex items-center gap-2 px-6 py-3 rounded-xl bg-white/5 border border-white/10 text-white font-semibold hover:bg-white/10 hover:border-blue-500/40 transition-all duration-300 hover:scale-105">
-              <i data-lucide="linkedin" class="w-5 h-5 text-blue-400"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="w-5 h-5 text-blue-400"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
               LinkedIn
             </a>
           </div>
@@ -236,7 +242,7 @@
                 PCP
               </div>
               <div>
-                <h3 class="font-semibold text-white">Pangeran Pasaribu</h3>
+                <p class="font-semibold text-white">Pangeran Christian Pardamean Pasaribu</p>
                 <p class="text-sm text-gray-400">Senior Odoo Developer</p>
                 <div class="flex items-center gap-1 mt-1">
                   <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
@@ -267,7 +273,7 @@
 
           <!-- Tech stack mini -->
           <div class="glass-card rounded-2xl p-5">
-            <p class="text-xs text-gray-500 uppercase tracking-wider mb-3 font-mono">Core Stack</p>
+            <p class="text-xs text-gray-400 uppercase tracking-wider mb-3 font-mono">Core Stack</p>
             <div class="flex flex-wrap gap-2">
               <span class="tech-badge">🐍 Python</span>
               <span class="tech-badge">🟣 Odoo</span>
@@ -284,7 +290,7 @@
     </div>
 
     <!-- Scroll indicator -->
-    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-500 text-xs animate-bounce">
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-400 text-xs animate-bounce">
       <span>Scroll to explore</span>
       <i data-lucide="chevrons-down" class="w-5 h-5"></i>
     </div>
@@ -375,14 +381,14 @@
         <!-- Right: Quick facts -->
         <div class="lg:col-span-2 reveal">
           <div class="glass-card rounded-2xl p-6 space-y-4">
-            <h3 class="text-sm text-gray-500 uppercase tracking-wider font-mono mb-4">Quick Facts</h3>
+            <h3 class="text-sm text-gray-400 uppercase tracking-wider font-mono mb-4">Quick Facts</h3>
             <div class="space-y-4">
               <div class="flex items-start gap-3">
                 <div class="w-9 h-9 rounded-lg bg-blue-500/15 flex items-center justify-center flex-shrink-0">
                   <i data-lucide="briefcase" class="w-4 h-4 text-blue-400"></i>
                 </div>
                 <div>
-                  <p class="text-xs text-gray-500">Current Position</p>
+                  <p class="text-xs text-gray-400">Current Position</p>
                   <p class="text-sm text-white font-medium">IT Programmer at PT Infomedia</p>
                 </div>
               </div>
@@ -391,7 +397,7 @@
                   <i data-lucide="graduation-cap" class="w-4 h-4 text-cyan-400"></i>
                 </div>
                 <div>
-                  <p class="text-xs text-gray-500">Education</p>
+                  <p class="text-xs text-gray-400">Education</p>
                   <p class="text-sm text-white font-medium">S1 Sistem Informasi</p>
                   <p class="text-xs text-gray-400">Gunadarma University</p>
                 </div>
@@ -401,7 +407,7 @@
                   <i data-lucide="map-pin" class="w-4 h-4 text-purple-400"></i>
                 </div>
                 <div>
-                  <p class="text-xs text-gray-500">Location</p>
+                  <p class="text-xs text-gray-400">Location</p>
                   <p class="text-sm text-white font-medium">Bekasi, West Java</p>
                   <p class="text-xs text-gray-400">Indonesia</p>
                 </div>
@@ -411,7 +417,7 @@
                   <i data-lucide="languages" class="w-4 h-4 text-green-400"></i>
                 </div>
                 <div>
-                  <p class="text-xs text-gray-500">Languages</p>
+                  <p class="text-xs text-gray-400">Languages</p>
                   <p class="text-sm text-white font-medium">Indonesian (Native)</p>
                   <p class="text-xs text-gray-400">English (Professional)</p>
                 </div>
@@ -421,7 +427,7 @@
                   <i data-lucide="mail" class="w-4 h-4 text-orange-400"></i>
                 </div>
                 <div>
-                  <p class="text-xs text-gray-500">Email</p>
+                  <p class="text-xs text-gray-400">Email</p>
                   <a href="mailto:pangeran.ian@gmail.com" class="text-sm text-blue-400 hover:text-blue-300 transition-colors font-medium">pangeran.ian@gmail.com</a>
                 </div>
               </div>
@@ -430,7 +436,7 @@
                   <i data-lucide="phone" class="w-4 h-4 text-blue-400"></i>
                 </div>
                 <div>
-                  <p class="text-xs text-gray-500">Phone</p>
+                  <p class="text-xs text-gray-400">Phone</p>
                   <a href="tel:+6285155270407" class="text-sm text-blue-400 hover:text-blue-300 transition-colors font-medium">+62 851-5527-0407</a>
                 </div>
               </div>
@@ -466,9 +472,9 @@
                     🏢
                   </div>
                   <div>
-                    <h3 class="text-lg font-bold text-white">IT Programmer <span class="text-xs font-normal text-gray-500">(Contract)</span></h3>
+                    <h3 class="text-lg font-bold text-white">IT Programmer <span class="text-xs font-normal text-gray-400">(Contract)</span></h3>
                     <p class="text-blue-400 font-semibold">PT Infomedia Nusantara</p>
-                    <p class="text-xs text-gray-500 mt-0.5">Subsidiary of PT Telkom Indonesia · Leading BPO Solutions Provider</p>
+                    <p class="text-xs text-gray-400 mt-0.5">Subsidiary of PT Telkom Indonesia · Leading BPO Solutions Provider</p>
                     <div class="flex flex-wrap gap-2 mt-1 lg:justify-end">
                       <span class="text-xs text-gray-400 flex items-center gap-1">
                         <i data-lucide="calendar" class="w-3 h-3"></i>
@@ -514,9 +520,9 @@
                     💻
                   </div>
                   <div>
-                    <h3 class="text-lg font-bold text-white">Odoo Programmer <span class="text-xs font-normal text-gray-500">(Contract)</span></h3>
+                    <h3 class="text-lg font-bold text-white">Odoo Programmer <span class="text-xs font-normal text-gray-400">(Contract)</span></h3>
                     <p class="text-cyan-400 font-semibold">Cendana Teknika Utama</p>
-                    <p class="text-xs text-gray-500 mt-0.5">Specialized IT &amp; Telecommunications Software House</p>
+                    <p class="text-xs text-gray-400 mt-0.5">Specialized IT &amp; Telecommunications Software House</p>
                     <div class="flex flex-wrap gap-2 mt-1">
                       <span class="text-xs text-gray-400 flex items-center gap-1">
                         <i data-lucide="calendar" class="w-3 h-3"></i>
@@ -553,9 +559,9 @@
                     🏢
                   </div>
                   <div>
-                    <h3 class="text-lg font-bold text-white">IT Programmer <span class="text-xs font-normal text-gray-500">(Contract)</span></h3>
+                    <h3 class="text-lg font-bold text-white">IT Programmer <span class="text-xs font-normal text-gray-400">(Contract)</span></h3>
                     <p class="text-blue-400 font-semibold">PT Infomedia Nusantara</p>
-                    <p class="text-xs text-gray-500 mt-0.5">Subsidiary of PT Telkom Indonesia</p>
+                    <p class="text-xs text-gray-400 mt-0.5">Subsidiary of PT Telkom Indonesia</p>
                     <div class="flex flex-wrap gap-2 mt-1 lg:justify-end">
                       <span class="text-xs text-gray-400 flex items-center gap-1">
                         <i data-lucide="calendar" class="w-3 h-3"></i>
@@ -599,9 +605,9 @@
                     🌐
                   </div>
                   <div>
-                    <h3 class="text-lg font-bold text-white">IT Programmer <span class="text-xs font-normal text-gray-500">(Contract)</span></h3>
+                    <h3 class="text-lg font-bold text-white">IT Programmer <span class="text-xs font-normal text-gray-400">(Contract)</span></h3>
                     <p class="text-purple-400 font-semibold">PT Global Service Indonesia</p>
-                    <p class="text-xs text-gray-500 mt-0.5">Subsidiary of United Tractors · Digital Solutions Provider</p>
+                    <p class="text-xs text-gray-400 mt-0.5">Subsidiary of United Tractors · Digital Solutions Provider</p>
                     <div class="flex flex-wrap gap-2 mt-1">
                       <span class="text-xs text-gray-400 flex items-center gap-1">
                         <i data-lucide="calendar" class="w-3 h-3"></i>
@@ -812,7 +818,7 @@
               </div>
             </div>
           </div>
-          <p class="text-xs text-gray-500">ORM, decorators, async, pandas, scripting, Odoo models</p>
+          <p class="text-xs text-gray-400">ORM, decorators, async, pandas, scripting, Odoo models</p>
         </div>
 
         <!-- Odoo ERP -->
@@ -827,7 +833,7 @@
               </div>
             </div>
           </div>
-          <p class="text-xs text-gray-500">v10–v19, custom modules, QWeb, OWL, XML, workflows</p>
+          <p class="text-xs text-gray-400">v10–v19, custom modules, QWeb, OWL, XML, workflows</p>
         </div>
 
         <!-- PostgreSQL -->
@@ -842,7 +848,7 @@
               </div>
             </div>
           </div>
-          <p class="text-xs text-gray-500">Query optimization, indexing, schema design, stored procedures</p>
+          <p class="text-xs text-gray-400">Query optimization, indexing, schema design, stored procedures</p>
         </div>
 
         <!-- JavaScript -->
@@ -857,7 +863,7 @@
               </div>
             </div>
           </div>
-          <p class="text-xs text-gray-500">ES6+, DOM manipulation, OWL framework, frontend integration</p>
+          <p class="text-xs text-gray-400">ES6+, DOM manipulation, OWL framework, frontend integration</p>
         </div>
 
         <!-- PHP -->
@@ -872,7 +878,7 @@
               </div>
             </div>
           </div>
-          <p class="text-xs text-gray-500">Laravel, MVC pattern, RESTful APIs, web applications</p>
+          <p class="text-xs text-gray-400">Laravel, MVC pattern, RESTful APIs, web applications</p>
         </div>
 
         <!-- Golang -->
@@ -887,7 +893,7 @@
               </div>
             </div>
           </div>
-          <p class="text-xs text-gray-500">Microservices, REST APIs, concurrent processing</p>
+          <p class="text-xs text-gray-400">Microservices, REST APIs, concurrent processing</p>
         </div>
 
         <!-- Tableau -->
@@ -902,7 +908,7 @@
               </div>
             </div>
           </div>
-          <p class="text-xs text-gray-500">Dashboards, data stories, calculated fields, live connections</p>
+          <p class="text-xs text-gray-400">Dashboards, data stories, calculated fields, live connections</p>
         </div>
 
         <!-- Git -->
@@ -917,7 +923,7 @@
               </div>
             </div>
           </div>
-          <p class="text-xs text-gray-500">Git, GitHub, GitLab, branching strategies, CI/CD</p>
+          <p class="text-xs text-gray-400">Git, GitHub, GitLab, branching strategies, CI/CD</p>
         </div>
 
         <!-- REST API -->
@@ -932,7 +938,7 @@
               </div>
             </div>
           </div>
-          <p class="text-xs text-gray-500">API design, integration, JSON-RPC, OAuth, webhooks</p>
+          <p class="text-xs text-gray-400">API design, integration, JSON-RPC, OAuth, webhooks</p>
         </div>
 
       </div>
@@ -953,7 +959,7 @@
 
       <!-- Version Timeline -->
       <div class="mb-16 reveal">
-        <h3 class="text-center text-sm text-gray-500 uppercase tracking-wider font-mono mb-8">Odoo Version Coverage</h3>
+        <h3 class="text-center text-sm text-gray-400 uppercase tracking-wider font-mono mb-8">Odoo Version Coverage</h3>
         <div class="odoo-version-grid">
           <div class="version-card version-legacy group">
             <div class="version-num">10</div>
@@ -1175,7 +1181,7 @@
               <div>
                 <h4 class="font-medium text-white text-sm">Microsoft Azure Fundamentals</h4>
                 <p class="text-xs text-blue-400 mt-0.5">AZ-900</p>
-                <p class="text-xs text-gray-500 mt-1">Microsoft</p>
+                <p class="text-xs text-gray-400 mt-1">Microsoft</p>
               </div>
             </div>
           </div>
@@ -1185,7 +1191,7 @@
               <div>
                 <h4 class="font-medium text-white text-sm">Microsoft 365 Fundamentals</h4>
                 <p class="text-xs text-blue-400 mt-0.5">MS-900</p>
-                <p class="text-xs text-gray-500 mt-1">Microsoft</p>
+                <p class="text-xs text-gray-400 mt-1">Microsoft</p>
               </div>
             </div>
           </div>
@@ -1195,7 +1201,7 @@
               <div>
                 <h4 class="font-medium text-white text-sm">Azure AI Fundamentals</h4>
                 <p class="text-xs text-blue-400 mt-0.5">AI-900</p>
-                <p class="text-xs text-gray-500 mt-1">Microsoft</p>
+                <p class="text-xs text-gray-400 mt-1">Microsoft</p>
               </div>
             </div>
           </div>
@@ -1218,7 +1224,7 @@
               <div>
                 <h4 class="font-medium text-white text-sm">Complete Python Bootcamp</h4>
                 <p class="text-xs text-gray-400 mt-1">Python 3 from beginner to advanced</p>
-                <p class="text-xs text-gray-500 mt-0.5">Udemy</p>
+                <p class="text-xs text-gray-400 mt-0.5">Udemy</p>
               </div>
             </div>
           </div>
@@ -1228,7 +1234,7 @@
               <div>
                 <h4 class="font-medium text-white text-sm">Odoo 16 Development</h4>
                 <p class="text-xs text-gray-400 mt-1">Module development & customization</p>
-                <p class="text-xs text-gray-500 mt-0.5">Udemy</p>
+                <p class="text-xs text-gray-400 mt-0.5">Udemy</p>
               </div>
             </div>
           </div>
@@ -1238,7 +1244,7 @@
               <div>
                 <h4 class="font-medium text-white text-sm">PostgreSQL for Everybody</h4>
                 <p class="text-xs text-gray-400 mt-1">Database design & advanced queries</p>
-                <p class="text-xs text-gray-500 mt-0.5">Udemy</p>
+                <p class="text-xs text-gray-400 mt-0.5">Udemy</p>
               </div>
             </div>
           </div>
@@ -1248,7 +1254,7 @@
               <div>
                 <h4 class="font-medium text-white text-sm">Tableau 2024 A-Z</h4>
                 <p class="text-xs text-gray-400 mt-1">Hands-on Tableau training for data science</p>
-                <p class="text-xs text-gray-500 mt-0.5">Udemy</p>
+                <p class="text-xs text-gray-400 mt-0.5">Udemy</p>
               </div>
             </div>
           </div>
@@ -1258,7 +1264,7 @@
               <div>
                 <h4 class="font-medium text-white text-sm">Go: The Complete Developer's Guide</h4>
                 <p class="text-xs text-gray-400 mt-1">Golang programming fundamentals to advanced</p>
-                <p class="text-xs text-gray-500 mt-0.5">Udemy</p>
+                <p class="text-xs text-gray-400 mt-0.5">Udemy</p>
               </div>
             </div>
           </div>
@@ -1268,7 +1274,7 @@
               <div>
                 <h4 class="font-medium text-white text-sm">REST API Design, Development & Management</h4>
                 <p class="text-xs text-gray-400 mt-1">Complete REST API guide</p>
-                <p class="text-xs text-gray-500 mt-0.5">Udemy</p>
+                <p class="text-xs text-gray-400 mt-0.5">Udemy</p>
               </div>
             </div>
           </div>
@@ -1297,7 +1303,7 @@
               <i data-lucide="mail" class="w-5 h-5 text-blue-400"></i>
             </div>
             <div>
-              <p class="text-xs text-gray-500 mb-0.5">Email</p>
+              <p class="text-xs text-gray-400 mb-0.5">Email</p>
               <p class="text-white font-medium group-hover:text-blue-400 transition-colors">pangeran.ian@gmail.com</p>
             </div>
             <i data-lucide="arrow-right" class="w-4 h-4 text-gray-600 group-hover:text-blue-400 ml-auto transition-all group-hover:translate-x-1"></i>
@@ -1308,7 +1314,7 @@
               <i data-lucide="phone" class="w-5 h-5 text-green-400"></i>
             </div>
             <div>
-              <p class="text-xs text-gray-500 mb-0.5">Phone / WhatsApp</p>
+              <p class="text-xs text-gray-400 mb-0.5">Phone / WhatsApp</p>
               <p class="text-white font-medium group-hover:text-green-400 transition-colors">+62 851-5527-0407</p>
             </div>
             <i data-lucide="arrow-right" class="w-4 h-4 text-gray-600 group-hover:text-green-400 ml-auto transition-all group-hover:translate-x-1"></i>
@@ -1316,10 +1322,10 @@
 
           <a href="https://www.linkedin.com/in/pangeranpas" target="_blank" rel="noopener noreferrer" class="contact-link glass-card rounded-2xl p-5 flex items-center gap-4 group hover:border-blue-500/30 border border-transparent transition-all">
             <div class="w-12 h-12 rounded-xl bg-blue-700/15 border border-blue-700/20 flex items-center justify-center group-hover:bg-blue-700/25 group-hover:scale-110 transition-all">
-              <i data-lucide="linkedin" class="w-5 h-5 text-blue-400"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="w-5 h-5 text-blue-400"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
             </div>
             <div>
-              <p class="text-xs text-gray-500 mb-0.5">LinkedIn</p>
+              <p class="text-xs text-gray-400 mb-0.5">LinkedIn</p>
               <p class="text-white font-medium group-hover:text-blue-400 transition-colors">linkedin.com/in/pangeranpas</p>
             </div>
             <i data-lucide="arrow-right" class="w-4 h-4 text-gray-600 group-hover:text-blue-400 ml-auto transition-all group-hover:translate-x-1"></i>
@@ -1330,7 +1336,7 @@
               <i data-lucide="map-pin" class="w-5 h-5 text-cyan-400"></i>
             </div>
             <div>
-              <p class="text-xs text-gray-500 mb-0.5">Location</p>
+              <p class="text-xs text-gray-400 mb-0.5">Location</p>
               <p class="text-white font-medium">Bekasi, West Java, Indonesia</p>
               <p class="text-xs text-gray-400">Open to remote & hybrid</p>
             </div>
@@ -1386,6 +1392,12 @@
     </div>
   </section>
 
+  <!-- Back to top -->
+  <button id="back-to-top" class="fixed bottom-6 right-6 w-11 h-11 rounded-xl bg-gradient-to-br from-blue-600 to-cyan-500 text-white flex items-center justify-center shadow-lg shadow-blue-500/30 opacity-0 translate-y-4 transition-all duration-300 hover:scale-110 hover:shadow-blue-500/50 z-40" aria-label="Back to top">
+    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  </button>
+  </main>
+
   <!-- ===================== FOOTER ===================== -->
   <footer class="py-8 bg-navy-950 border-t border-white/5">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1394,28 +1406,23 @@
           <div class="w-7 h-7 rounded-lg bg-gradient-to-br from-blue-500 to-cyan-400 flex items-center justify-center font-bold text-xs font-mono">PCP</div>
           <span class="text-gray-400 text-sm">Pangeran Christian Pardamean Pasaribu</span>
         </div>
-        <p class="text-gray-600 text-sm text-center">
-          © 2024 All rights reserved · Odoo ERP Developer & Software Engineer
+        <p class="text-gray-400 text-sm text-center">
+          © 2026 All rights reserved · Odoo ERP Developer & Software Engineer
         </p>
         <div class="flex items-center gap-4">
-          <a href="mailto:pangeran.ian@gmail.com" class="text-gray-500 hover:text-white transition-colors" aria-label="Email">
+          <a href="mailto:pangeran.ian@gmail.com" class="text-gray-400 hover:text-white transition-colors" aria-label="Email">
             <i data-lucide="mail" class="w-4 h-4"></i>
           </a>
-          <a href="https://www.linkedin.com/in/pangeranpas" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-white transition-colors" aria-label="LinkedIn">
-            <i data-lucide="linkedin" class="w-4 h-4"></i>
+          <a href="https://www.linkedin.com/in/pangeranpas" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="w-4 h-4"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           </a>
-          <a href="https://github.com/pangeranpas" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-white transition-colors" aria-label="GitHub">
-            <i data-lucide="github" class="w-4 h-4"></i>
+          <a href="https://github.com/pangeranpas" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition-colors" aria-label="GitHub">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="w-4 h-4"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
           </a>
         </div>
       </div>
     </div>
   </footer>
-
-  <!-- Back to top -->
-  <button id="back-to-top" class="fixed bottom-6 right-6 w-11 h-11 rounded-xl bg-gradient-to-br from-blue-600 to-cyan-500 text-white flex items-center justify-center shadow-lg shadow-blue-500/30 opacity-0 translate-y-4 transition-all duration-300 hover:scale-110 hover:shadow-blue-500/50 z-40" aria-label="Back to top">
-    <i data-lucide="arrow-up" class="w-5 h-5"></i>
-  </button>
 
   <script src="js/portfolio.js"></script>
 </body>

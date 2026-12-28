@@ -1,5 +1,5 @@
 /* =====================================================
-   PORTFOLIO JS — Pangeran Christian Pasaribu
+   PORTFOLIO JS — Pangeran Christian Pardamean Pasaribu
    ===================================================== */
 
 'use strict';
@@ -40,9 +40,15 @@ function initNavbar() {
 function initMobileMenu() {
   const btn = document.getElementById('menu-btn');
   const menu = document.getElementById('mobile-menu');
-  const icon = document.getElementById('menu-icon');
 
   if (!btn || !menu) return;
+
+  const setMenuIcon = (name) => {
+    const icon = document.getElementById('menu-icon');
+    if (!icon) return;
+    icon.setAttribute('data-lucide', name);
+    if (typeof lucide !== 'undefined') lucide.createIcons({ root: btn });
+  };
 
   btn.addEventListener('click', () => {
     const isOpen = !menu.classList.contains('hidden');
@@ -50,17 +56,11 @@ function initMobileMenu() {
     if (isOpen) {
       menu.classList.add('hidden');
       btn.setAttribute('aria-expanded', 'false');
-      if (icon) {
-        icon.setAttribute('data-lucide', 'menu');
-        if (typeof lucide !== 'undefined') lucide.createIcons({ nodes: [icon] });
-      }
+      setMenuIcon('menu');
     } else {
       menu.classList.remove('hidden');
       btn.setAttribute('aria-expanded', 'true');
-      if (icon) {
-        icon.setAttribute('data-lucide', 'x');
-        if (typeof lucide !== 'undefined') lucide.createIcons({ nodes: [icon] });
-      }
+      setMenuIcon('x');
     }
   });
 
@@ -70,10 +70,7 @@ function initMobileMenu() {
     link.addEventListener('click', () => {
       menu.classList.add('hidden');
       btn.setAttribute('aria-expanded', 'false');
-      if (icon) {
-        icon.setAttribute('data-lucide', 'menu');
-        if (typeof lucide !== 'undefined') lucide.createIcons({ nodes: [icon] });
-      }
+      setMenuIcon('menu');
     });
   });
 }
@@ -83,6 +80,11 @@ function initScrollReveal() {
   const reveals = document.querySelectorAll('.reveal');
 
   if (!reveals.length) return;
+
+  if (!('IntersectionObserver' in window)) {
+    reveals.forEach(el => el.classList.add('visible'));
+    return;
+  }
 
   const observer = new IntersectionObserver(
     (entries) => {
@@ -146,27 +148,32 @@ function initActiveNavLinks() {
 
   if (!sections.length || !navLinks.length) return;
 
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = entry.target.getAttribute('id');
-          navLinks.forEach(link => {
-            link.classList.remove('active');
-            if (link.getAttribute('href') === `#${id}`) {
-              link.classList.add('active');
-            }
-          });
-        }
-      });
-    },
-    {
-      threshold: 0.4,
-      rootMargin: '-80px 0px -40% 0px',
-    }
+  const linkedIds = new Set(
+    Array.from(navLinks).map(link => link.getAttribute('href').slice(1))
+  );
+  const trackedSections = Array.from(sections).filter(section =>
+    linkedIds.has(section.getAttribute('id'))
   );
 
-  sections.forEach(section => observer.observe(section));
+  const updateActiveLink = () => {
+    const navHeight = document.getElementById('navbar')?.offsetHeight || 70;
+    const threshold = navHeight + 1;
+    let currentId = null;
+
+    trackedSections.forEach(section => {
+      if (section.getBoundingClientRect().top <= threshold) {
+        currentId = section.getAttribute('id');
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.toggle('active', link.getAttribute('href') === `#${currentId}`);
+    });
+  };
+
+  window.addEventListener('scroll', updateActiveLink, { passive: true });
+  window.addEventListener('resize', updateActiveLink);
+  updateActiveLink();
 }
 
 // =================== BACK TO TOP ===================

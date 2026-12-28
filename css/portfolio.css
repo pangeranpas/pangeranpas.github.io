@@ -1,5 +1,5 @@
 /* =====================================================
-   PORTFOLIO CSS — Pangeran Christian Pasaribu
+   PORTFOLIO CSS — Pangeran Christian Pardamean Pasaribu
    Modern Dark Theme · Navy + Electric Blue + Cyan
    ===================================================== */
 
@@ -532,4 +532,6 @@ button:focus-visible {
   #navbar, #back-to-top, .hero-grid { display: none !important; }
   body { background: white !important; color: black !important; }
   section { page-break-inside: avoid; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+  .hero-animate { opacity: 1 !important; animation: none !important; }
 }

@@ -143,7 +143,7 @@ Each section in `index.html` is clearly commented with `<!-- ===== SECTION NAME 
 ## 📞 Contact
 
 **Pangeran Christian Pardamean Pasaribu**
-- 📧 pangeranpasaribu@gmail.com
+- 📧 pangeran.ian@gmail.com
 - 📱 +62 851-5527-0407
 - 💼 linkedin.com/in/pangeranpas
 - 📍 Bekasi, West Java, Indonesia
